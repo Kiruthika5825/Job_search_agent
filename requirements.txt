@@ -1,0 +1,8 @@
+phidata  
+requests 
+beautifulsoup4 
+openpyxl 
+duckduckgosearch
+googlegenerativeai
+ddgs
+openai
